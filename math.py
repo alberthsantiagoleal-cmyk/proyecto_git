@@ -1,4 +1,10 @@
 numero = int(input("ingrese un numero"))
 numero2 = int(input("ingrese un nuemro"))
 suma = numero + numero2
-print(f"La suma de {numero} con {numero2} es {suma} ")
+print(f"La suma de {numero} con {numero2} es {suma}")
+
+numero = int(input("ingrese un numero"))
+numero2 = int(input("ingrese un nuemro"))
+resta = numero - numero2
+print(f"La resta de {numero} con {numero2} es {resta}")
+
