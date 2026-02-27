@@ -12,3 +12,8 @@ numero = int(input("ingrese un numero"))
 numero2 = int(input("ingrese un nuemro"))
 multiplicacion = numero * numero2
 print(f"La multiplicacion de {numero} con {numero2} es {multiplicacion}")
+
+numero = int(input("ingrese un numero"))
+numero2 = int(input("ingrese un nuemro"))
+dividir = numero / numero2
+print(f"La division de {numero} con {numero2} es {division}")
