@@ -8,3 +8,7 @@ numero2 = int(input("ingrese un nuemro"))
 resta = numero - numero2
 print(f"La resta de {numero} con {numero2} es {resta}")
 
+numero = int(input("ingrese un numero"))
+numero2 = int(input("ingrese un nuemro"))
+multiplicacion = numero * numero2
+print(f"La multiplicacion de {numero} con {numero2} es {multiplicacion}")
